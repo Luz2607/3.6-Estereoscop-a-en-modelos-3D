@@ -1,3 +1,342 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:336ca25af6c2160c8e36d2cce18e4b107be9331b2d67ca7fd3856123dbd71c99
-size 6564
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 65532,
+      "max": [
+        15.322759628295898,
+        5.941380023956299,
+        15.489635467529297
+      ],
+      "min": [
+        -17.394119262695313,
+        2.1763460636138916,
+        -9.34332275390625
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 786384,
+      "componentType": 5126,
+      "count": 65532,
+      "max": [
+        0.9998598098754883,
+        0.9996784925460815,
+        0.999678909778595
+      ],
+      "min": [
+        -0.9999895691871643,
+        -1.0,
+        -0.9997990727424622
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 65532,
+      "max": [
+        0.9998700022697449,
+        0.9996330142021179
+      ],
+      "min": [
+        0.00019099999917671084,
+        0.18568399548530579
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 306021,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 1572768,
+      "componentType": 5126,
+      "count": 65534,
+      "max": [
+        17.63905906677246,
+        6.132759094238281,
+        16.269023895263672
+      ],
+      "min": [
+        -17.394119262695313,
+        2.134413003921509,
+        -15.138718605041504
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 2359176,
+      "componentType": 5126,
+      "count": 65534,
+      "max": [
+        0.9997802972793579,
+        0.9996784925460815,
+        0.9999998807907104
+      ],
+      "min": [
+        -0.9999895691871643,
+        -1.0,
+        -0.9999539256095886
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 524256,
+      "componentType": 5126,
+      "count": 65534,
+      "max": [
+        0.999284029006958,
+        0.9996340274810791
+      ],
+      "min": [
+        0.00021399999968707561,
+        0.18167699873447418
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 1224084,
+      "componentType": 5125,
+      "count": 270435,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 3145584,
+      "componentType": 5126,
+      "count": 11979,
+      "max": [
+        15.192882537841797,
+        6.080879211425781,
+        16.040287017822266
+      ],
+      "min": [
+        -13.78653621673584,
+        2.1900761127471924,
+        -11.874214172363281
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 3289332,
+      "componentType": 5126,
+      "count": 11979,
+      "max": [
+        0.9998598098754883,
+        0.9999232888221741,
+        0.9994248747825623
+      ],
+      "min": [
+        -0.9999895691871643,
+        -0.9999995231628418,
+        -0.999393105506897
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 1048528,
+      "componentType": 5126,
+      "count": 11979,
+      "max": [
+        0.9995449781417847,
+        0.9996340274810791
+      ],
+      "min": [
+        0.00021300000662449747,
+        0.18413299322128296
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 2305824,
+      "componentType": 5125,
+      "count": 27114,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "DroneDiva (https://sketchfab.com/DroneDiva)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/joseph-cone-cabin-quartzsite-arizona-f6700aac2aea4b85bb109c93c9cfed4a",
+      "title": "Joseph Cone Cabin – Quartzsite, Arizona"
+    },
+    "generator": "Sketchfab-16.75.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 2414280,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1144360,
+      "byteOffset": 2414280,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 3433080,
+      "byteOffset": 3558640,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 6991720,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/material_00_baseColor.jpeg"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "material_00",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Object_1",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 5,
+            "POSITION": 4,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Object_2",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 9,
+            "POSITION": 8,
+            "TEXCOORD_0": 10
+          },
+          "indices": 11,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        0.9683536887168884,
+        -4.154051736276797e-17,
+        0.24958185851573944,
+        0.0,
+        6.938893903907228e-17,
+        -1.0,
+        -2.914335439641036e-16,
+        0.0,
+        0.24958185851573944,
+        2.9481499213377136e-16,
+        -0.9683536887168884,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2,
+        3,
+        4
+      ],
+      "name": "scene_mesh_textured.obj.cleaner.materialmerger.gles"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_2"
+    },
+    {
+      "mesh": 1,
+      "name": "Object_3"
+    },
+    {
+      "mesh": 2,
+      "name": "Object_4"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ]
+}
