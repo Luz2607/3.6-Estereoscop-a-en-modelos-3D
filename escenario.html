@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Escenario WebXR (VR)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Import map: resolvemos "three" y los addons -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+    <!-- Nav a Personaje -->
+<a class="btn-nav" href="./index.html" aria-label="Volver al personaje">Volver al personaje</a>
+
+  <!-- El botón VR aparece automáticamente (VRButton) -->
+  <script type="module" src="js/escenario.js"></script>
+</body>
+</html>
